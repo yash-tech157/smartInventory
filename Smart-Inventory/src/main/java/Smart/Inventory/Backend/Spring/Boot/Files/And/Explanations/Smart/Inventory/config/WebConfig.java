@@ -15,6 +15,9 @@ public class WebConfig implements WebMvcConfigurer  {
 	                .allowedOrigins(allowedOrigins)
 	                .allowedMethods("*")
 	                .allowedHeaders("*");
+//	        .allowedOrigins("*");
+	       
+	        
 	        
 	        
 	    }
